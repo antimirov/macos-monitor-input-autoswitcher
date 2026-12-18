@@ -9,6 +9,16 @@ You still need **two video cables to the Mac**. This is a workaround for
 manual input selection, not a driver for DisplayPort Multi-Stream Transport
 (MST). It does not enable independent desktops over a single USB-C daisy chain.
 
+## Screenshots
+
+| Dashboard | Control Center | Menu bar |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/dashboard.png" width="328" alt="HP Desk Input dashboard with Auto Switch on, both USB hubs not detected and USB-C as the last request"> | <img src="docs/screenshots/control-center.png" width="140" alt="HP Desk Input tile showing blue monitors and Automatic"> | [<img src="docs/screenshots/menu-bar.png" width="28" alt="Two-monitor status icon">](docs/screenshots/menu-popover.png) |
+
+**Automatic** means the app is watching for connections. Here, both monitors
+are unplugged. Click the menu bar icon to [see the popover](docs/screenshots/menu-popover.png)
+with hub status and the last input request.
+
 ## Why I built it
 
 At a shared desk, a Windows laptop could use both monitors through one USB-C
