@@ -1,0 +1,15 @@
+.DS_Store
+.pytest_cache/
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.app/
+*.appex/
+*.dSYM/
+*.xcarchive/
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
+*.log
